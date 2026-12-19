@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeliGo - Formulario</title>
+    <link rel="stylesheet" href="CSS Página web\Formulario.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="titleBar">
+    <div id="titleLogo" onclick="window.location.href='QuienesSomos.html'" style="cursor:pointer;">
+        <img src="Images\Logo DeliGo.png" alt="Logo" class="mini-logo">
+        DeliGo
+    </div>
+    <div id="windowControls">
+        <button class="wc-btn">─</button>
+        <button class="wc-btn">□</button>
+        <button class="wc-btn danger">✕</button>
+    </div>
+</div>
+
+<div class="top-options-bar" style="margin-top: 20px;">
+    <div class="header-item" onclick="window.location.href='Quienes somos y roles.html'">
+        <span class="header-icon">👥</span>
+        <span>Roles</span>
+    </div>
+
+    <div class="header-item header-center" onclick="window.location.href='Explicacion empresa.html'">
+        <span class="header-icon">📄</span>
+        <span>Sobre nosotros</span>
+    </div>
+</div>
+
+<div class="form-container">
+    <section class="form-card">
+        <h2>Contáctanos</h2>
+        <form id="envioForm">
+            <div class="input-group">
+                <label for="poblacio">Población</label>
+                <select id="poblacio" name="poblacion" onchange="comprobarOtro(this)">
+                    <option value="alzira">Alzira</option>
+                    <option value="valencia">Valencia</option>
+                    <option value="carcagente">Carcagente</option>
+                    <option value="otro">Otro...</option>
+                </select>
+            </div>
+            
+            <div id="group-otro" class="input-group is-hidden">
+                <label for="poblacion-extra">Especificad la población</label>
+                <input type="text" id="poblacion-extra" name="poblacion_extra" placeholder="¿Cuál es tu población?">
+            </div>
+
+            <div class="input-group">
+                <label for="direccion">Dirección</label>
+                <input type="text" id="direccion" name="direccion" placeholder="Calle, número, puerta ..." required>
+            </div>
+            
+            <div class="input-group">
+                <label for="telefono">Teléfono de contacto</label>
+                <input type="text" id="telefono" name="telefono" placeholder="600 000 000" required>
+            </div>
+
+            <div class="input-group">
+                <label for="observaciones">Avisos para el repartidor</label>
+                <textarea id="observaciones" name="observaciones" placeholder="Ej: El timbre no funciona ..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Confirmar envío</button>
+        </form>
+    </section>
+</div>
+
+<script>
+    function comprobarOtro(select){
+        const campoExtra = document.getElementById('group-otro');
+        const inputExtra = document.getElementById('poblacion-extra');
+
+        if (select.value === 'otro'){
+            campoExtra.classList.remove('is-hidden');
+            inputExtra.focus();
+            inputExtra.required = true;
+        } else {
+            campoExtra.classList.add('is-hidden');
+            inputExtra.required = false;
+            inputExtra.value = ""; 
+        }
+    }
+
+    document.getElementById('envioForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('¡Datos confirmados correctamente! Preparando su envío...');
+    });
+</script>
+</body>
+</html>

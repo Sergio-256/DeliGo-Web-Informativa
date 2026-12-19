@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeliGo - Equipo de Desarrollo</title>
+    <link rel="stylesheet" href="CSS Página web\Quienes somos y roles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="titleBar">
+        <div id="titleLogo" onclick="window.location.href='QuienesSomos.html'" style="cursor:pointer;">
+            <img src="Images\Logo DeliGo.png" alt="Logo" class="mini-logo">
+            DeliGo
+        </div>
+        <div id="windowControls">
+            <button class="wc-btn">─</button>
+            <button class="wc-btn">□</button>
+            <button class="wc-btn danger">✕</button>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <section class="hero-about">
+            <div class="top-options-bar">
+                <div class="header-item" onclick="window.location.href='Explicacion empresa.html'">
+                    <span class="header-icon">🕴️</span>
+                    <span>Sobre nosotros</span>
+                </div>
+
+                <div class="header-item header-center" onclick="window.location.href='Formulario.html'">
+                    <span class="header-icon">📝</span>
+                    <span>Formulario</span>
+                </div>
+            </div>
+
+            <h1>Equipo de Desarrollo DeliGo</h1>
+
+            <div class="info-card">
+                <div class="info-description">
+                    
+                    <div class="group-photo-container">
+                        <h2>Nuestro Equipo</h2>
+                        <img src="Images\Foto grupal.png" alt="Foto grupal del equipo DeliGo">
+                    </div>
+
+                    <h2>Miembros del Proyecto</h2>
+                    <div class="roles-grid">
+                        
+                        <div class="member-card">
+                            <img src="Images\Paula.png" alt="Paula">
+                            <h3>Paula</h3>
+                            <p>Backend & DevOps Engineer</p>
+                            <span class="email"> paula@florida-uni.es</span>
+                        </div>
+
+                        <div class="member-card">
+                            <img src="Images\Sergio.jpeg" alt="Sergio">
+                            <h3>Sergio</h3>
+                            <p>Software architect</p>
+                            <span class="email"> sergio@florida-uni.es</span>
+                        </div>
+
+                        <div class="member-card">
+                            <img src="Images\Mario.jpeg" alt="Mario">
+                            <h3>Mario</h3>
+                            <p>UI/UX Designer & Brand Manager</p>
+                            <span class="email"> mario@florida-uni.es</span>
+                        </div>
+
+                        <div class="member-card">
+                            <img src="Images\Antonio.jpeg" alt="Antonio">
+                            <h3>Antonio</h3>
+                            <p>Lead Web Developer</p>
+                            <span class="email"> antonio@florida-uni.es</span>
+                        </div>
+
+                    </div>
+
+                    <h2>Explicación de Roles y Funciones</h2>
+                    
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Integrante</th>
+                                    <th>Rol Asignado</th>
+                                    <th>Descripción y Funciones Principales</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Sergio</td>
+                                    <td style="color: var(--primary); font-weight: 500;">Software Architect</td>
+                                    <td>
+                                        <ul>
+                                          <li>Responsable de la arquitectura de software principal y de estructurar la lógica del código del proyecto.</li>
+                                            <li>Supervisión técnica de la integración entre las vistas de usuario y los procesos del sistema.</li>
+                                            <li>Diseño y elaboración del modelo Entidad/Relación (E/R) de la base de datos del proyecto.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Antonio</td>
+                                    <td style="color: var(--primary); font-weight: 500;">Lead Web Developer</td>
+                                    <td>
+                                        <ul>
+                                            <li>Desarrollo y programación completa de toda la estructura del sitio web utilizando HTML5 y CSS3 de manera eficiente.</li>
+                                            <li>Diseño de la interfaz de usuario (UI), asegurando que la página sea completamente responsive y se adapte a cualquier dispositivo.</li>
+                                            <li>Creación de la identidad visual, logotipos, botones de navegación y estructuración visual de los datos del formulario de DeliGo.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Mario</td>
+                                    <td style="color: var(--primary); font-weight: 500;">UI/UX Designer & Brand Manager</td>
+                                    <td>
+                                        <ul>
+                                            <li>Diseño creativo y elaboración del logotipo corporativo e identidad de marca oficial de DeliGo.</li>
+                                            <li>Creación y personalización de las hojas de estilo (CSS) para la interfaz visual de la aplicación.</li>
+                                            <li>Apoyo en tareas auxiliares de diseño gráfico e iconografía para la interfaz de usuario del proyecto.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Paula</td>
+                                    <td style="color: var(--primary); font-weight: 500;"> Backend & DevOps Engineer</td>
+                                    <td>
+                                        <ul>
+                                            <li>Creación y estructuración de la base de datos en MySQL, definiendo tablas, vistas y triggers para el sistema.</li>
+                                            <li>Configuración y despliegue del entorno del proyecto mediante contenedores con Docker Compose.</li>
+                                            <li>Diseño y prototipado interactivo de las pantallas y flujos de navegación del módulo de la aplicación en Figma.</li>
+                                        </ul>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

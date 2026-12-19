@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeliGo - Descripción</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS Página web\Descripcion empresa.css">
+</head>
+<body>
+    <div id="titleBar">
+        <div id="titleLogo">
+            <img src="Images\Logo DeliGo.png" alt="Logo" class="mini-logo">
+            DeliGo
+        </div>
+        <div id="titleDrag"></div>
+        <div id="windowControls">
+            <button class="wc-btn" id="btnMin">─</button>
+            <button class="wc-btn" id="btnMax">□</button>
+            <button class="wc-btn danger" id="btnClose">✕</button>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <section class="hero-about">
+            <div class="top-options-bar">
+                <div class="header-item" onclick="window.location.href='Quienes somos y roles.html'">
+                    <span class="header-icon">👥</span>
+                    <span>Roles</span>
+                </div>
+
+                <div class="header-item header-center" onclick="window.location.href='Formulario.html'">
+                    <span class="header-icon">📝</span>
+                    <span>Formulario</span>
+                </div>
+            </div>
+
+            <h1>Somos DeliGo, la empresa líder en Delivery</h1>
+
+            <div class="info-card">
+                <div class="logo-section">
+                    <img src="Images\Logo DeliGo.png" class="main-logo" alt="Logo Principal">
+                </div>
+
+                <div class="info-description">
+                    <p>
+                        <strong>DeliGo</strong> es un ecosistema digital de proximidad que conecta de forma rápida e intuitiva a los mejores restaurantes de tu zona, repartidores y clientes. Resolvemos la digitalización de la hostelería local y te ofrecemos la mejor experiencia de comida a domicilio en pocos clics.
+                    </p>
+                    <p>
+                        Mediante un diseño responsivo moderno en modo oscuro y funcionalidades interactivas avanzadas, garantizamos una navegación fluida, entregas rápidas y una gestión eficiente para que disfrutes de tu cocina favorita sin complicaciones.
+                    </p>
+                </div>
+            </div>
+
+            <div class="captures-section">
+                
+                <div class="captura-row">
+                    <div class="captura-media">
+                        <img src="Images\Menú.jpg" alt="Menú" class="app-screenshot">
+                    </div>
+                    <div class="captura-info">
+                        <h2>Menú digital interactivo</h2>
+                        <p>
+                            Explora una carta digital dinámica y visualmente atractiva. Nuestro menú interactivo te permite filtrar platos por categorías, consultar ingredientes detallados, alérgenos e información nutricional al instante. Diseñado para que encuentres tu comida favorita y personalices cada ingrediente de forma rápida y sencilla.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="captura-row reverse">
+                    <div class="captura-info">
+                        <h2>Historial y estado de pedidos</h2>
+                        <p>
+                            Mantén el control absoluto de tus solicitudes culinarias. Accede a un historial detallado de tus pedidos anteriores para poder repetir tus combinaciones favoritas con un solo toque, y sigue el estado de preparación y reparto de tu comida activa paso a paso.
+                        </p>
+                    </div>
+                    <div class="captura-media">
+                        <img src="Images\Pedidos.jpg" alt="Pedidos" class="app-screenshot">
+                    </div>
+                </div>
+
+                <div class="captura-row">
+                    <div class="captura-media">
+                        <img src="Images\Carrito.jpg" alt="Carrito" class="app-screenshot">
+                    </div>
+                    <div class="captura-info">
+                        <h2>Gestión de carrito y Resumen</h2>
+                        <p>
+                           Revisa y gestiona tu pedido en tiempo real antes de pasar por caja. El carrito inteligente te desglosa de manera transparente el precio de los platos, los costes de envío y los descuentos aplicados. Añade comentarios especiales para la cocina o modifica las cantidades con un solo clic sin perder el ritmo de tu compra.
+                        </p>
+                    </div>
+                </div>         
+            </div>
+        </section>
+    </div>
+</body>
+</html>
